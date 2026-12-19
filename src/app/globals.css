@@ -22,7 +22,7 @@
 
 /* Type roles. Anek Latin's width axis carries the hierarchy: wide for her name, normal for reading. */
 @utility type-display {
-  font-size: clamp(2.5rem, 1.25rem + 6.6vw, 6.5rem);
+  font-size: clamp(2rem, 0.85rem + 7.5vw, 6.5rem);
   font-stretch: 125%;
   font-weight: 620;
   line-height: 0.94;
@@ -30,7 +30,7 @@
 }
 
 @utility type-heading {
-  font-size: 1.5rem;
+  font-size: clamp(1.3125rem, 1.15rem + 0.55vw, 1.5rem);
   font-stretch: 112%;
   font-weight: 600;
   line-height: 1.15;
@@ -38,7 +38,7 @@
 }
 
 @utility type-title {
-  font-size: 1.3125rem;
+  font-size: clamp(1.125rem, 1.05rem + 0.35vw, 1.3125rem);
   font-stretch: 106%;
   font-weight: 600;
   line-height: 1.25;
@@ -58,11 +58,17 @@
   margin-inline: auto;
   width: 100%;
   max-width: 76rem;
-  padding-inline: 1.25rem;
+  padding-inline: max(1rem, env(safe-area-inset-left, 0px)) max(1rem, env(safe-area-inset-right, 0px));
 
   @media (min-width: 40rem) {
-    padding-inline: 2rem;
+    padding-inline: max(2rem, env(safe-area-inset-left, 0px)) max(2rem, env(safe-area-inset-right, 0px));
   }
+}
+
+@utility prose-width {
+  width: 100%;
+  max-width: 44rem;
+  min-width: 0;
 }
 
 @utility link {
@@ -138,6 +144,7 @@
     line-height: 1.55;
     font-kerning: normal;
     text-rendering: optimizeLegibility;
+    overflow-x: clip;
   }
 
   @media (min-width: 48rem) {
@@ -177,7 +184,7 @@
   }
 
   [id] {
-    scroll-margin-top: 1.5rem;
+    scroll-margin-top: max(5.5rem, calc(env(safe-area-inset-top, 0px) + 4.5rem));
   }
 }
 

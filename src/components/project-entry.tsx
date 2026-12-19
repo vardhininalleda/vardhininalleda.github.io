@@ -6,8 +6,8 @@ export function ProjectEntry({ project, headingLevel }: { project: Project; head
   const projectUrls = project.urls ?? (project.url ? [project.url] : []);
 
   return (
-    <article id={id} aria-labelledby={`${id}-title`} className="max-w-[44rem]">
-      <Heading id={`${id}-title`} className="type-title">
+    <article id={id} aria-labelledby={`${id}-title`} className="prose-width break-words">
+      <Heading id={`${id}-title`} className="type-title break-words">
         {project.name}
       </Heading>
       {project.description && <p className="mt-1 text-muted">{project.description}</p>}

@@ -40,7 +40,7 @@ export default function Home() {
       <div id="top">
         <SiteHeader />
       </div>
-      <main id="main" className="page-width">
+      <main id="main" className="page-width min-w-0 overflow-x-clip">
         <Hero />
         <Experience />
         <Projects />
