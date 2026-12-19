@@ -8,7 +8,7 @@ export function SiteHeader() {
     <header className="page-width sticky top-0 z-30 border-b border-rule/90 bg-cotton/92 pt-[env(safe-area-inset-top,0px)] backdrop-blur-sm">
       <div className="flex min-h-14 items-center justify-between gap-3 py-2 sm:min-h-16 sm:gap-4">
         <a
-          href="#top"
+          href="#intro"
           translate="no"
           className="inline-flex min-h-11 min-w-0 shrink items-center font-semibold sm:[font-stretch:112%]"
         >

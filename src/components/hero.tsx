@@ -7,7 +7,7 @@ export function Hero() {
   const [givenNames, surname] = [name.split(" ").slice(0, -1).join(" "), name.split(" ").at(-1)];
 
   return (
-    <section aria-labelledby="intro-title" className="pt-8 pb-12 sm:pt-12 sm:pb-16 md:pb-20">
+    <section id="intro" aria-labelledby="intro-title" className="scroll-snap-section pt-8 pb-12 sm:pt-12 sm:pb-16 md:pb-20">
       <div className="grid min-w-0 gap-8 sm:gap-10 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:items-start md:gap-8 lg:gap-10 xl:gap-12">
         <div className="min-w-0 w-full">
           <h1 id="intro-title" className="type-display-hero" translate="no">

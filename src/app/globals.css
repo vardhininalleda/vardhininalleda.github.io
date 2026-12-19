@@ -85,6 +85,19 @@
   min-width: 0;
 }
 
+@utility scroll-snap-section {
+  scroll-snap-align: start;
+  scroll-snap-stop: always;
+  scroll-margin-top: var(--site-header-offset);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .scroll-snap-section {
+    scroll-snap-align: none;
+    scroll-snap-stop: normal;
+  }
+}
+
 @utility link {
   color: var(--color-madder);
   text-decoration-line: underline;
@@ -146,6 +159,7 @@
     -webkit-text-size-adjust: 100%;
     -webkit-tap-highlight-color: color-mix(in srgb, var(--color-madder) 16%, transparent);
     scroll-behavior: smooth;
+    scroll-padding-top: var(--site-header-offset);
   }
 
   @media (min-width: 40rem) {
@@ -177,6 +191,13 @@
   @media (prefers-reduced-motion: reduce) {
     html {
       scroll-behavior: auto;
+      scroll-snap-type: none;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-snap-type: y mandatory;
     }
   }
 

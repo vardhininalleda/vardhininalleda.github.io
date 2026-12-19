@@ -4,6 +4,7 @@ import { Projects } from "@/components/projects";
 import { SiteFooter } from "@/components/site-footer";
 import { SiteHeader } from "@/components/site-header";
 import { Skills } from "@/components/skills";
+import { SectionScrollEnhancer } from "@/components/section-scroll";
 import { Certifications, Education, Internships } from "@/components/training";
 import { site } from "@/content/site";
 import { currentJob, linkedin, resume } from "@/lib/resume";
@@ -50,6 +51,7 @@ export default function Home() {
         <Education />
       </main>
       <SiteFooter />
+      <SectionScrollEnhancer />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(personJsonLd).replace(/</g, "\\u003c") }}

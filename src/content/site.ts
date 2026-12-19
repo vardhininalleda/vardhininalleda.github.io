@@ -23,6 +23,7 @@ export const site = {
     linkedin: "LinkedIn profile",
     linkedinShort: "LinkedIn",
     skip: "Skip to content",
+    nextSection: "Next section",
   },
   carousel: {
     caption: "Projects",
