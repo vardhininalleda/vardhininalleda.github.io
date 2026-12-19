@@ -1,0 +1,243 @@
+@import "tailwindcss";
+
+/* Palette from Pochampally ikat: cotton ground, indigo ink, madder red, turmeric. */
+@theme {
+  --color-*: initial;
+  --color-cotton: #f4f5f2;
+  --color-ink: #1c2340;
+  --color-madder: #a3342b;
+  --color-turmeric: #d9a21b;
+  --color-muted: #5a6070;
+  --color-rule: #d5d8d2;
+  /* On the ink panel: secondary text (7.1:1) and inactive lines (3.3:1, the minimum for graphics) */
+  --color-ink-muted: #a9b0c3;
+  --color-ink-line: #6b7390;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --font-sans: var(--font-anek), ui-sans-serif, system-ui, sans-serif;
+}
+
+/* Type roles. Anek Latin's width axis carries the hierarchy: wide for her name, normal for reading. */
+@utility type-display {
+  font-size: clamp(2.5rem, 1.25rem + 6.6vw, 6.5rem);
+  font-stretch: 125%;
+  font-weight: 620;
+  line-height: 0.94;
+  letter-spacing: -0.02em;
+}
+
+@utility type-heading {
+  font-size: 1.5rem;
+  font-stretch: 112%;
+  font-weight: 600;
+  line-height: 1.15;
+  letter-spacing: -0.005em;
+}
+
+@utility type-title {
+  font-size: 1.3125rem;
+  font-stretch: 106%;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+@utility type-lead {
+  font-size: clamp(1.1875rem, 1.05rem + 0.6vw, 1.4375rem);
+  line-height: 1.42;
+}
+
+@utility type-small {
+  font-size: 0.9375rem;
+  line-height: 1.45;
+}
+
+@utility page-width {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 76rem;
+  padding-inline: 1.25rem;
+
+  @media (min-width: 40rem) {
+    padding-inline: 2rem;
+  }
+}
+
+@utility link {
+  color: var(--color-madder);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.22em;
+
+  &:hover {
+    text-decoration-thickness: 2px;
+  }
+}
+
+/* Hover states change colour instantly; only the press moves, so all motion stays transform-based. */
+@utility button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.375rem;
+  min-height: 3rem;
+  padding-inline: 1.25rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-stretch: 106%;
+  line-height: 1.2;
+  transition: transform 150ms var(--ease-out-soft);
+
+  &:active {
+    transform: translateY(1px);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+  }
+}
+
+@utility button-primary {
+  background-color: var(--color-ink);
+  color: var(--color-cotton);
+
+  &:hover {
+    background-color: var(--color-madder);
+  }
+}
+
+@utility button-secondary {
+  box-shadow: inset 0 0 0 1.5px var(--color-ink);
+  color: var(--color-ink);
+
+  &:hover {
+    background-color: color-mix(in srgb, var(--color-ink) 7%, transparent);
+  }
+}
+
+@layer base {
+  html {
+    background-color: var(--color-cotton);
+    color: var(--color-ink);
+    color-scheme: light;
+    -webkit-text-size-adjust: 100%;
+    -webkit-tap-highlight-color: color-mix(in srgb, var(--color-madder) 16%, transparent);
+    scroll-behavior: smooth;
+  }
+
+  a,
+  button {
+    touch-action: manipulation;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    font-size: 1.0625rem;
+    line-height: 1.55;
+    font-kerning: normal;
+    text-rendering: optimizeLegibility;
+  }
+
+  @media (min-width: 48rem) {
+    body {
+      font-size: 1.125rem;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    text-wrap: balance;
+  }
+
+  p,
+  li,
+  dd {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--color-turmeric);
+    color: var(--color-ink);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-madder);
+    outline-offset: 3px;
+    border-radius: 2px;
+  }
+
+  [id] {
+    scroll-margin-top: 1.5rem;
+  }
+}
+
+/* Routing figure: one sequence on load, transform and opacity only. Without motion it shows the end state. */
+@keyframes route-step-in {
+  from {
+    opacity: 0;
+    transform: translateY(0.5rem);
+  }
+}
+
+@keyframes route-line-in {
+  from {
+    transform: scaleY(0);
+  }
+}
+
+@keyframes route-rail-in {
+  from {
+    transform: scaleX(0);
+  }
+}
+
+@keyframes route-fade-in {
+  from {
+    opacity: 0;
+  }
+}
+
+@keyframes route-pick {
+  from {
+    opacity: 0;
+    transform: scale(0.82);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .route-step {
+    animation: route-step-in 260ms var(--ease-out-soft) both;
+    animation-delay: var(--route-delay, 0ms);
+  }
+
+  .route-line {
+    transform-origin: top;
+    animation: route-line-in 200ms var(--ease-out-soft) both;
+    animation-delay: var(--route-delay, 0ms);
+  }
+
+  .route-rail {
+    animation: route-rail-in 240ms var(--ease-out-soft) both;
+    animation-delay: var(--route-delay, 0ms);
+  }
+
+  .route-fade {
+    animation: route-fade-in 240ms ease-out both;
+    animation-delay: var(--route-delay, 0ms);
+  }
+
+  .route-pick {
+    animation: route-pick 280ms var(--ease-out-soft) both;
+    animation-delay: var(--route-delay, 0ms);
+  }
+}

@@ -1,0 +1,239 @@
+{
+  "$schema": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
+  "basics": {
+    "name": "Shiva Naga Vardhini Nalleda",
+    "label": "Generative AI Engineer",
+    "summary": "Generative AI Engineer (Associate Software Engineer, Enfec Solutions) with 2 years building Large Language Model (LLM) applications in Python. Developed Nethive IQ, an enterprise ChatGPT-style assistant for a US telecom client on Azure-hosted OpenAI models, and a supervisor-agent system that routes each user query to the most suitable of 4–5 task-specific agents. Hands-on with Retrieval-Augmented Generation (RAG), prompt engineering, multi-agent orchestration, Django REST Framework APIs and Redis-based session state. B.Tech in Information Technology, with AICTE virtual internships in AI-ML (AWS Academy) and Salesforce development.",
+    "location": {
+      "city": "Hyderabad",
+      "region": "Telangana",
+      "countryCode": "IN"
+    },
+    "profiles": [
+      {
+        "network": "LinkedIn",
+        "username": "nalleda-vardhini-reddy-0877a8237",
+        "url": "https://www.linkedin.com/in/nalleda-vardhini-reddy-0877a8237"
+      }
+    ]
+  },
+  "work": [
+    {
+      "name": "Enfec Solutions",
+      "position": "Associate Software Engineer",
+      "startDate": "2024-10",
+      "summary": "Two projects: Nethive IQ, an enterprise AI chatbot for a US telecom client, and Supervisor Agent, a multi-agent orchestration system."
+    },
+    {
+      "name": "Blue Prism University, AICTE–EduSkills",
+      "position": "Robotic Process Automation Virtual Internship",
+      "startDate": "2022-07",
+      "endDate": "2022-09",
+      "highlights": [
+        "Completed a 10-week Robotic Process Automation (RPA) virtual internship of course sessions and assessments, supported by Blue Prism University."
+      ]
+    },
+    {
+      "name": "SmartInternz, AICTE",
+      "position": "Salesforce Developer Virtual Internship",
+      "startDate": "2022-04",
+      "endDate": "2022-06",
+      "highlights": [
+        "Completed an 8-week Salesforce Developer track on Trailhead covering Apex, testing and debugging, Lightning Web Components (LWC) and APIs, flows, security and process automation.",
+        "Earned the Apex Specialist and Process Automation Specialist superbadges."
+      ]
+    },
+    {
+      "name": "Palo Alto Networks, AICTE–EduSkills",
+      "position": "Cybersecurity Virtual Internship",
+      "startDate": "2022-03",
+      "endDate": "2022-05",
+      "highlights": [
+        "Completed a 10-week cybersecurity virtual internship of course sessions and assessments, supported by Palo Alto Networks Cybersecurity Academy."
+      ]
+    },
+    {
+      "name": "AWS Academy, AICTE–EduSkills",
+      "position": "AI-ML Virtual Internship",
+      "startDate": "2021-10",
+      "endDate": "2021-12",
+      "highlights": [
+        "Completed a 10-week AI-ML virtual internship of course sessions and assessments, supported by AWS Academy."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "institution": "Vignana Bharathi Institute of Technology",
+      "area": "Information Technology",
+      "studyType": "Bachelor of Technology",
+      "startDate": "2019-07",
+      "endDate": "2023-06"
+    }
+  ],
+  "certificates": [
+    {
+      "name": "Apex Specialist Superbadge",
+      "issuer": "Salesforce Trailhead"
+    },
+    {
+      "name": "Process Automation Specialist Superbadge",
+      "issuer": "Salesforce Trailhead"
+    },
+    {
+      "name": "Prompt Engineering"
+    },
+    {
+      "name": "Data Preprocessing"
+    },
+    {
+      "name": "Cloud Computing"
+    },
+    {
+      "name": "Cloud Security Alliance"
+    },
+    {
+      "name": "Blockchain Technology"
+    },
+    {
+      "name": "CSS & JavaScript"
+    }
+  ],
+  "skills": [
+    {
+      "name": "Generative AI",
+      "keywords": [
+        "Large Language Models (LLMs)",
+        "Retrieval-Augmented Generation (RAG)",
+        "Agentic AI",
+        "Multi-Agent Orchestration",
+        "Prompt Engineering"
+      ]
+    },
+    {
+      "name": "LLM Frameworks & Cloud",
+      "keywords": [
+        "LangChain",
+        "LangGraph",
+        "Azure OpenAI",
+        "Microsoft Azure"
+      ]
+    },
+    {
+      "name": "Machine Learning",
+      "keywords": [
+        "Machine Learning (ML)",
+        "Deep Learning (DL)",
+        "Natural Language Processing (NLP)",
+        "Clustering"
+      ]
+    },
+    {
+      "name": "Languages & Libraries",
+      "keywords": [
+        "Python",
+        "SQL",
+        "Pandas",
+        "NumPy",
+        "PyTest"
+      ]
+    },
+    {
+      "name": "Backend & Data",
+      "keywords": [
+        "Django REST Framework",
+        "REST APIs",
+        "PostgreSQL",
+        "MySQL",
+        "Redis"
+      ]
+    },
+    {
+      "name": "Tools",
+      "keywords": [
+        "Git",
+        "Postman",
+        "JupyterHub"
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "name": "Nethive IQ",
+      "description": "Enterprise AI Chatbot for a US Telecom Client",
+      "type": "application",
+      "entity": "Enfec Solutions",
+      "roles": [
+        "Associate Software Engineer"
+      ],
+      "highlights": [
+        "Developed Nethive IQ, an enterprise ChatGPT-style application for a US telecom client, using Azure-hosted OpenAI models.",
+        "Designed and implemented Retrieval-Augmented Generation (RAG) pipelines that retrieve relevant context from the client's business data to generate accurate, context-aware responses.",
+        "Built backend services in Python and Django REST Framework, integrating REST APIs to support the AI-powered application workflows.",
+        "Integrated LLM capabilities into the chatbot workflow, writing the instructions and prompts sent to the Azure OpenAI endpoint.",
+        "Optimized backend performance to reduce chat response latency."
+      ],
+      "keywords": [
+        "Python",
+        "Django REST Framework",
+        "Azure OpenAI",
+        "RAG",
+        "REST APIs"
+      ]
+    },
+    {
+      "name": "Supervisor Agent",
+      "description": "Multi-Agent Orchestration System",
+      "type": "application",
+      "entity": "Enfec Solutions",
+      "roles": [
+        "Associate Software Engineer"
+      ],
+      "highlights": [
+        "Developed a multi-agent orchestration system in which a supervisor agent analyzes each user query and routes it to the most suitable of 4–5 task-specific agents.",
+        "Implemented query classification and routing logic for the in-house router, built instead of an off-the-shelf router such as OpenRouter, to separate new requests from follow-up queries.",
+        "Designed conversation-aware routing that reuses the previously assigned agent for related follow-up queries.",
+        "Integrated Redis for session-state management, keeping conversation context across interactions.",
+        "Implemented routing history and activity logging to track agent selection, query processing and orchestration workflows."
+      ],
+      "keywords": [
+        "Python",
+        "Redis",
+        "LLM agents"
+      ]
+    },
+    {
+      "name": "Image Segmentation using Python",
+      "description": "Academic project, B.Tech",
+      "type": "academic",
+      "entity": "Vignana Bharathi Institute of Technology",
+      "highlights": [
+        "Implemented image segmentation algorithms in Python and NumPy to identify and isolate individual objects within images.",
+        "Generated segmented output images in which each object was clearly separated from the background for accurate analysis."
+      ],
+      "keywords": [
+        "Python",
+        "NumPy"
+      ]
+    },
+    {
+      "name": "Real Estate Management using Blockchain",
+      "description": "Academic project, B.Tech",
+      "type": "academic",
+      "entity": "Vignana Bharathi Institute of Technology",
+      "highlights": [
+        "Developed a decentralized platform for secure and transparent real estate transactions using smart contracts and distributed ledger technology.",
+        "Kept transaction records tamper-proof on the blockchain, building trust between buyers and sellers."
+      ],
+      "keywords": [
+        "Blockchain",
+        "Smart Contracts",
+        "Distributed Ledger Technology"
+      ]
+    }
+  ],
+  "meta": {
+    "version": "v1.0.0",
+    "lastModified": "2026-12-19T14:53:00+05:30"
+  }
+}
