@@ -152,7 +152,7 @@
 
 @layer base {
   html {
-    --site-header-offset: calc(env(safe-area-inset-top, 0px) + 9rem);
+    --site-header-offset: calc(env(safe-area-inset-top, 0px) + 4.25rem);
     background-color: var(--color-cotton);
     color: var(--color-ink);
     color-scheme: light;
@@ -164,7 +164,7 @@
 
   @media (min-width: 40rem) {
     html {
-      --site-header-offset: calc(env(safe-area-inset-top, 0px) + 10.5rem);
+      --site-header-offset: calc(env(safe-area-inset-top, 0px) + 4.5rem);
     }
   }
 
