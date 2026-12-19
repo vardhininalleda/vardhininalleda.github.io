@@ -6,7 +6,7 @@ import { type Project, slugify } from "@/lib/resume";
 
 const copy = site.carousel;
 const MAX_HIGHLIGHTS = 5;
-const AUTO_ADVANCE_MS = 8000;
+const AUTO_ADVANCE_MS = 2500;
 
 function projectUrls(project: Project) {
   return project.urls ?? (project.url ? [project.url] : []);
