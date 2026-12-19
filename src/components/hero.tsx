@@ -1,6 +1,9 @@
+import { demoProjects } from "@/content/demo-projects";
 import { site } from "@/content/site";
-import { currentJob, formatMonth, linkedin, resume, resumePdf } from "@/lib/resume";
+import { currentJob, employerProjects, formatMonth, linkedin, ownProjects, resume, resumePdf } from "@/lib/resume";
 import { ProjectCarousel } from "./project-carousel";
+
+const carouselProjects = [...employerProjects, ...demoProjects, ...ownProjects];
 
 export function Hero() {
   const { name, label, location } = resume.basics;
@@ -33,7 +36,7 @@ export function Hero() {
           </div>
         </div>
         <div className="min-w-0 w-full lg:sticky lg:top-[var(--site-header-offset)] lg:self-start">
-          <ProjectCarousel projects={resume.projects} />
+          <ProjectCarousel projects={carouselProjects} />
         </div>
       </div>
     </section>

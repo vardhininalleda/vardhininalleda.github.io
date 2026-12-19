@@ -24,6 +24,8 @@ export const site = {
     linkedinShort: "LinkedIn",
     skip: "Skip to content",
     nextSection: "Next section",
+    liveDemo: "Live demo",
+    githubCode: "View the code on GitHub",
   },
   carousel: {
     caption: "Projects",
@@ -33,6 +35,7 @@ export const site = {
     slideOf: "of",
     internship: "Internship project",
     academic: "Academic project",
+    demo: "Portfolio demo",
     builtWith: "Built with",
   },
 } as const;

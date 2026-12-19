@@ -2,21 +2,19 @@
 
 import { useCallback, useEffect, useId, useState } from "react";
 import { site } from "@/content/site";
-import { type Project, slugify } from "@/lib/resume";
+import { type Project, projectUrls, slugify } from "@/lib/resume";
+import { linkLabel } from "./project-entry";
 
 const copy = site.carousel;
 const MAX_HIGHLIGHTS = 5;
 const AUTO_ADVANCE_MS = 2500;
-
-function projectUrls(project: Project) {
-  return project.urls ?? (project.url ? [project.url] : []);
-}
 
 function projectKind(project: Project) {
   if (project.roles?.some((role) => /\bintern/i.test(role)) || /internship project/i.test(project.description ?? "")) {
     return copy.internship;
   }
   if (project.type === "academic") return copy.academic;
+  if (project.type === "demo") return copy.demo;
   return null;
 }
 
@@ -116,7 +114,7 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
           setPaused(document.hidden);
         }
       }}
-      className="flex w-full min-w-0 flex-col overflow-hidden rounded-[6px] bg-ink p-4 text-cotton sm:p-6 md:min-h-[24rem] md:p-8"
+      className="@container flex w-full min-w-0 flex-col overflow-hidden rounded-[6px] bg-ink p-4 text-cotton sm:p-6 md:min-h-[24rem] md:p-8"
     >
       <div className="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
         <figcaption id={`${regionId}-caption`} className="type-small text-ink-muted">
@@ -163,7 +161,23 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
         )}
       </div>
 
-      <div className="mt-5 border-t border-ink-line/60 pt-4 sm:mt-6">
+      {/* one 44px dot per project needs a row of its own; on narrower carousels the arrows and the counter cover it */}
+      <div
+        className="mt-4 -mb-2 hidden flex-wrap justify-center gap-0.5 @min-[20rem]:flex sm:mt-5"
+        role="tablist"
+        aria-label={copy.caption}
+      >
+        {projects.map((entry, dotIndex) => (
+          <CarouselDot
+            key={entry.name}
+            active={dotIndex === index}
+            label={entry.name}
+            onClick={() => setIndex(dotIndex)}
+          />
+        ))}
+      </div>
+
+      <div className="mt-5 border-t border-ink-line/60 pt-4 sm:mt-6 @min-[20rem]:mt-0">
         {urls.length > 0 && (
           <div className="mb-3 flex flex-wrap gap-x-4 gap-y-2">
             {urls.map((url) => (
@@ -172,7 +186,7 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
                 href={url}
                 className="type-small inline-flex min-h-11 items-center break-all text-cotton underline decoration-turmeric decoration-2 underline-offset-[0.25em] hover:text-turmeric focus-visible:outline-turmeric"
               >
-                {url.includes("github.com") ? "GitHub" : new URL(url).hostname.replace(/^www\./, "")}
+                {url.includes("github.com") ? "GitHub" : linkLabel(project, url)}
               </a>
             ))}
           </div>
@@ -193,16 +207,6 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
             >
               <span aria-hidden>←</span>
             </button>
-            <div className="flex flex-1 justify-center gap-0.5 sm:flex-none" role="tablist" aria-label={copy.caption}>
-              {projects.map((entry, dotIndex) => (
-                <CarouselDot
-                  key={entry.name}
-                  active={dotIndex === index}
-                  label={entry.name}
-                  onClick={() => setIndex(dotIndex)}
-                />
-              ))}
-            </div>
             <button
               type="button"
               onClick={() => go(1)}

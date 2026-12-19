@@ -59,6 +59,8 @@ export function formatMonth(date?: string): string {
 
 export const formatRange = (start: string, end?: string) => `${formatMonth(start)} – ${formatMonth(end)}`;
 
+export const projectUrls = (project: Project) => project.urls ?? (project.url ? [project.url] : []);
+
 export const slugify = (text: string) =>
   text
     .toLowerCase()
@@ -74,6 +76,7 @@ export const currentJob = jobs.find((job) => !job.endDate);
 /** Projects done for an employer are linked to the job by `entity`; the rest are listed on their own. */
 export const projectsFor = (employer: string) => resume.projects.filter((project) => project.entity === employer);
 const employers = new Set(resume.work.map((entry) => entry.name));
+export const employerProjects = resume.projects.filter((project) => project.entity && employers.has(project.entity));
 export const ownProjects = resume.projects.filter((project) => !project.entity || !employers.has(project.entity));
 
 const linkedinProfile = resume.basics.profiles.find((profile) => profile.network === "LinkedIn");

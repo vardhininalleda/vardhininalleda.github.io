@@ -27,10 +27,11 @@ export function SectionScrollEnhancer() {
   }, []);
 
   useEffect(() => {
-    syncCurrent();
+    const frame = requestAnimationFrame(syncCurrent);
     window.addEventListener("scroll", syncCurrent, { passive: true });
     window.addEventListener("resize", syncCurrent);
     return () => {
+      cancelAnimationFrame(frame);
       window.removeEventListener("scroll", syncCurrent);
       window.removeEventListener("resize", syncCurrent);
     };
