@@ -26,7 +26,7 @@
     },
     {
       "name": "AssistedCareer, Perabot Furnishings",
-      "position": "Full Stack Developer",
+      "position": "Full Stack Developer Intern",
       "location": "Remote",
       "startDate": "2023-01",
       "endDate": "2023-06"
@@ -218,11 +218,11 @@
     },
     {
       "name": "AssistedCareer",
-      "description": "Career Development & Resume Builder Platform",
+      "description": "Internship Project: Career Development & Resume Builder Platform",
       "type": "application",
       "entity": "AssistedCareer, Perabot Furnishings",
       "roles": [
-        "Full Stack Developer"
+        "Full Stack Developer Intern"
       ],
       "highlights": [
         "Developed a full-stack career development platform in Python and Django for career-related services and user-focused application workflows.",

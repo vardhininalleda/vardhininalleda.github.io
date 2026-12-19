@@ -1,4 +1,5 @@
-import { formatRange, internships, resume } from "@/lib/resume";
+import { formatRange, internships, projectsFor, resume } from "@/lib/resume";
+import { ProjectEntry } from "./project-entry";
 import { Section } from "./section";
 
 export function Internships() {
@@ -18,6 +19,13 @@ export function Internships() {
                 {highlight}
               </p>
             ))}
+            {projectsFor(entry.name).length > 0 && (
+              <div className="mt-6 space-y-10 border-l-2 border-rule pl-5 sm:pl-8">
+                {projectsFor(entry.name).map((project) => (
+                  <ProjectEntry key={project.name} project={project} headingLevel="h4" />
+                ))}
+              </div>
+            )}
           </li>
         ))}
       </ul>
