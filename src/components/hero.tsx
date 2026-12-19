@@ -8,13 +8,13 @@ export function Hero() {
 
   return (
     <section aria-labelledby="intro-title" className="pt-8 pb-12 sm:pt-12 sm:pb-16 md:pb-20">
-      <h1 id="intro-title" className="type-display" translate="no">
-        <span className="block">{givenNames}</span> <span className="block">{surname}</span>
-      </h1>
-
-      <div className="mt-8 grid min-w-0 gap-8 sm:mt-10 sm:gap-10 lg:mt-14 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:items-start lg:gap-12 xl:gap-16">
-        <div className="prose-width min-w-0">
-          <p className="type-heading">
+      <div className="grid min-w-0 gap-8 sm:gap-10 md:grid-cols-[minmax(0,1.15fr)_minmax(0,0.85fr)] md:items-start md:gap-8 lg:gap-10 xl:gap-12">
+        <div className="min-w-0 w-full">
+          <h1 id="intro-title" className="type-display-hero" translate="no">
+            <span className="block">{givenNames}</span>
+            <span className="block">{surname}</span>
+          </h1>
+          <p className="type-heading mt-6 sm:mt-8">
             {label} in {location.city}
           </p>
           <p className="type-lead mt-4">{site.tagline}</p>
@@ -32,7 +32,7 @@ export function Hero() {
             </a>
           </div>
         </div>
-        <div className="min-w-0 lg:sticky lg:top-36 lg:self-start">
+        <div className="min-w-0 w-full lg:sticky lg:top-[var(--site-header-offset)] lg:self-start">
           <ProjectCarousel projects={resume.projects} />
         </div>
       </div>

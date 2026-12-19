@@ -10,7 +10,7 @@ export function Section({ id, children }: { id: SectionId; children: ReactNode }
       aria-labelledby={`${id}-title`}
       className="border-t border-rule py-10 sm:py-12 md:grid md:grid-cols-[9rem_minmax(0,1fr)] md:gap-8 md:py-14 lg:grid-cols-[12rem_minmax(0,1fr)] lg:gap-10 lg:py-16 xl:grid-cols-[14rem_minmax(0,1fr)]"
     >
-      <h2 id={`${id}-title`} className="type-heading md:sticky md:top-[8.75rem] md:self-start lg:top-36">
+      <h2 id={`${id}-title`} className="type-heading md:sticky md:top-[var(--site-header-offset)] md:self-start">
         {sectionLabel(id)}
       </h2>
       <div className="mt-6 min-w-0 md:mt-0">{children}</div>

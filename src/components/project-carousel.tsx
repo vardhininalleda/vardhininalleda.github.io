@@ -116,7 +116,7 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
           setPaused(document.hidden);
         }
       }}
-      className="flex w-full min-w-0 flex-col overflow-hidden rounded-[6px] bg-ink p-4 text-cotton sm:min-h-[26rem] sm:p-6 md:min-h-[28rem] md:p-8"
+      className="flex w-full min-w-0 flex-col overflow-hidden rounded-[6px] bg-ink p-4 text-cotton sm:p-6 md:min-h-[24rem] md:p-8"
     >
       <div className="flex flex-col gap-1 sm:flex-row sm:items-start sm:justify-between sm:gap-4">
         <figcaption id={`${regionId}-caption`} className="type-small text-ink-muted">
@@ -146,7 +146,7 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
         )}
 
         {highlights.length > 0 && (
-          <ul className="mt-4 max-h-[11.5rem] list-disc space-y-2 overflow-y-auto overscroll-contain pl-5 marker:text-turmeric sm:mt-5 sm:max-h-[13.5rem] md:max-h-none">
+          <ul className="mt-4 max-h-[11.5rem] list-disc space-y-2 overflow-y-auto overscroll-contain pl-5 marker:text-turmeric sm:mt-5 sm:max-h-[13.5rem] md:max-h-none md:overflow-visible">
             {highlights.map((highlight) => (
               <li key={highlight} className="type-small break-words pl-1 text-cotton/95">
                 {highlight}
