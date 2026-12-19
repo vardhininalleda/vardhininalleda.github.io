@@ -6,6 +6,7 @@ import { type Project, slugify } from "@/lib/resume";
 
 const copy = site.carousel;
 const MAX_HIGHLIGHTS = 5;
+const AUTO_ADVANCE_MS = 8000;
 
 function projectUrls(project: Project) {
   return project.urls ?? (project.url ? [project.url] : []);
@@ -28,6 +29,8 @@ function projectSubtitle(project: Project) {
 export function ProjectCarousel({ projects }: { projects: Project[] }) {
   const [index, setIndex] = useState(0);
   const [animateSlides, setAnimateSlides] = useState(true);
+  const [autoPlay, setAutoPlay] = useState(false);
+  const [paused, setPaused] = useState(false);
   const regionId = useId();
   const total = projects.length;
 
@@ -39,9 +42,28 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
   );
 
   useEffect(() => {
-    const reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-    setAnimateSlides(!reduced);
+    const media = window.matchMedia("(prefers-reduced-motion: reduce)");
+    const syncMotion = () => {
+      const reduced = media.matches;
+      setAnimateSlides(!reduced);
+      setAutoPlay(!reduced);
+    };
+    syncMotion();
+    media.addEventListener("change", syncMotion);
+    return () => media.removeEventListener("change", syncMotion);
   }, []);
+
+  useEffect(() => {
+    const onVisibility = () => setPaused(document.hidden);
+    document.addEventListener("visibilitychange", onVisibility);
+    return () => document.removeEventListener("visibilitychange", onVisibility);
+  }, []);
+
+  useEffect(() => {
+    if (!autoPlay || paused || total <= 1) return;
+    const timer = window.setInterval(() => go(1), AUTO_ADVANCE_MS);
+    return () => window.clearInterval(timer);
+  }, [autoPlay, paused, total, go, index]);
 
   if (total === 0) return null;
 
@@ -53,10 +75,19 @@ export function ProjectCarousel({ projects }: { projects: Project[] }) {
   return (
     <figure
       aria-labelledby={`${regionId}-caption`}
+      aria-roledescription="carousel"
       tabIndex={0}
       onKeyDown={(event) => {
         if (event.key === "ArrowLeft") go(-1);
         if (event.key === "ArrowRight") go(1);
+      }}
+      onMouseEnter={() => setPaused(true)}
+      onMouseLeave={() => setPaused(document.hidden)}
+      onFocusCapture={() => setPaused(true)}
+      onBlurCapture={(event) => {
+        if (!event.currentTarget.contains(event.relatedTarget as Node | null)) {
+          setPaused(document.hidden);
+        }
       }}
       className="flex min-h-[28rem] flex-col rounded-[6px] bg-ink p-6 text-cotton sm:min-h-[30rem] sm:p-8"
     >
