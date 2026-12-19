@@ -26,6 +26,7 @@ export interface Project {
   highlights?: string[];
   keywords?: string[];
   url?: string;
+  urls?: string[];
 }
 
 export interface Resume {

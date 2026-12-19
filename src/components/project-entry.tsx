@@ -3,6 +3,7 @@ import { type Project, slugify } from "@/lib/resume";
 export function ProjectEntry({ project, headingLevel }: { project: Project; headingLevel: "h3" | "h4" }) {
   const Heading = headingLevel;
   const id = slugify(project.name);
+  const projectUrls = project.urls ?? (project.url ? [project.url] : []);
 
   return (
     <article id={id} aria-labelledby={`${id}-title`} className="max-w-[44rem]">
@@ -25,10 +26,14 @@ export function ProjectEntry({ project, headingLevel }: { project: Project; head
           {project.keywords.join(", ")}
         </p>
       )}
-      {project.url && (
-        <a href={project.url} className="link mt-3 inline-flex min-h-11 items-center">
-          {project.url.includes("github.com") ? "View the code on GitHub" : "View the project"}
-        </a>
+      {projectUrls.length > 0 && (
+        <div className="mt-3 flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:gap-x-5">
+          {projectUrls.map((url) => (
+            <a key={url} href={url} className="link inline-flex min-h-11 items-center">
+              {url.includes("github.com") ? "View the code on GitHub" : new URL(url).hostname.replace(/^www\./, "")}
+            </a>
+          ))}
+        </div>
       )}
     </article>
   );

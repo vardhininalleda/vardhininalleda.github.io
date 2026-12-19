@@ -3,7 +3,7 @@
   "basics": {
     "name": "Shiva Naga Vardhini Nalleda",
     "label": "Generative AI Engineer",
-    "summary": "Generative AI Engineer (Associate Software Engineer, Enfec Solutions) with 2 years building Large Language Model (LLM) applications in Python. Developed Nethive IQ, an enterprise ChatGPT-style assistant for a US telecom client on Azure-hosted OpenAI models, and a supervisor-agent system that routes each user query to the most suitable of 4–5 task-specific agents. Hands-on with Retrieval-Augmented Generation (RAG), prompt engineering, multi-agent orchestration, Django REST Framework APIs and Redis-based session state. B.Tech in Information Technology, with AICTE virtual internships in AI-ML (AWS Academy) and Salesforce development.",
+    "summary": "Generative AI Engineer (Associate Software Engineer, Enfec Solutions) with 2 years building Large Language Model (LLM) applications, Django REST APIs and React.js workflows. Developed Nethive IQ, an enterprise ChatGPT-style assistant for a US telecom client on Azure-hosted OpenAI models, and a supervisor-agent system that routes queries across 4–5 task-specific agents. Earlier built AssistedCareer, a Django and React career development and resume-builder platform with Django REST Framework APIs, template-driven resume rendering, live preview and PDF export.",
     "location": {
       "city": "Hyderabad",
       "region": "Telangana",
@@ -23,6 +23,13 @@
       "position": "Associate Software Engineer",
       "startDate": "2024-10",
       "summary": "Two projects: Nethive IQ, an enterprise AI chatbot for a US telecom client, and Supervisor Agent, a multi-agent orchestration system."
+    },
+    {
+      "name": "AssistedCareer, Perabot Furnishings",
+      "position": "Full Stack Developer",
+      "location": "Remote",
+      "startDate": "2023-01",
+      "endDate": "2023-06"
     },
     {
       "name": "Blue Prism University, AICTE–EduSkills",
@@ -133,24 +140,31 @@
       "keywords": [
         "Python",
         "SQL",
+        "JavaScript (ES6+)",
         "Pandas",
         "NumPy",
         "PyTest"
       ]
     },
     {
-      "name": "Backend & Data",
+      "name": "Backend & Frontend",
       "keywords": [
+        "Django",
         "Django REST Framework",
         "REST APIs",
-        "PostgreSQL",
-        "MySQL",
-        "Redis"
+        "React.js",
+        "HTML5",
+        "CSS3"
       ]
     },
     {
-      "name": "Tools",
+      "name": "Data, Cloud & Tools",
       "keywords": [
+        "PostgreSQL",
+        "MySQL",
+        "MongoDB",
+        "Redis",
+        "AWS",
         "Git",
         "Postman",
         "JupyterHub"
@@ -203,6 +217,39 @@
       ]
     },
     {
+      "name": "AssistedCareer",
+      "description": "Career Development & Resume Builder Platform",
+      "type": "application",
+      "entity": "AssistedCareer, Perabot Furnishings",
+      "roles": [
+        "Full Stack Developer"
+      ],
+      "highlights": [
+        "Developed a full-stack career development platform in Python and Django for career-related services and user-focused application workflows.",
+        "Designed Django REST Framework APIs for user profiles, professional information, resume data and application workflows.",
+        "Engineered a dynamic resume builder for structured profile data, resume sections, template-driven rendering, live preview and PDF export.",
+        "Built responsive React.js, JavaScript, HTML5 and CSS3 interfaces integrated with Django backend services.",
+        "Implemented Django ORM models, backend validation, data persistence and user-specific access controls for reliable resume management."
+      ],
+      "keywords": [
+        "Python",
+        "Django",
+        "Django REST Framework",
+        "React.js",
+        "JavaScript (ES6+)",
+        "PostgreSQL",
+        "REST APIs",
+        "HTML5",
+        "CSS3",
+        "AWS"
+      ],
+      "url": "https://resume.assistedcareer.com/",
+      "urls": [
+        "https://www.assistedcareer.com/",
+        "https://resume.assistedcareer.com/"
+      ]
+    },
+    {
       "name": "Image Segmentation using Python",
       "description": "Academic project, B.Tech",
       "type": "academic",
@@ -234,6 +281,6 @@
   ],
   "meta": {
     "version": "v1.0.0",
-    "lastModified": "2026-12-19T14:53:00+05:30"
+    "lastModified": "2026-12-19T20:19:00+05:30"
   }
 }
