@@ -37,7 +37,8 @@
       "startDate": "2022-07",
       "endDate": "2022-09",
       "highlights": [
-        "Completed a 10-week Robotic Process Automation (RPA) virtual internship of course sessions and assessments, supported by Blue Prism University."
+        "Completed a 10-week Robotic Process Automation (RPA) virtual internship of instructor-led sessions and assessments, supported by Blue Prism University.",
+        "Studied RPA concepts, business process automation fundamentals, and how software robots support repeatable workflow automation through the Blue Prism–supported curriculum."
       ]
     },
     {
@@ -46,8 +47,9 @@
       "startDate": "2022-04",
       "endDate": "2022-06",
       "highlights": [
-        "Completed an 8-week Salesforce Developer track on Trailhead covering Apex, testing and debugging, Lightning Web Components (LWC) and APIs, flows, security and process automation.",
-        "Earned the Apex Specialist and Process Automation Specialist superbadges."
+        "Completed an 8-week Salesforce Developer virtual internship on Trailhead through SmartInternz and AICTE, with instructor-led sessions and assessments.",
+        "Learned Salesforce Fundamentals, Organizational Setup, Relationship & Process Automation, Types of Flows & Security, Apex, Testing & Debugging, VS Code Setup & CLI Setup, and Lightning Web Components (LWC) & API.",
+        "Earned the Apex Specialist and Process Automation Specialist superbadges on Trailhead."
       ]
     },
     {
@@ -56,7 +58,8 @@
       "startDate": "2022-03",
       "endDate": "2022-05",
       "highlights": [
-        "Completed a 10-week cybersecurity virtual internship of course sessions and assessments, supported by Palo Alto Networks Cybersecurity Academy."
+        "Completed a 10-week cybersecurity virtual internship of instructor-led sessions and assessments, supported by Palo Alto Networks Cybersecurity Academy.",
+        "Studied cybersecurity fundamentals, common threat types, network security concepts, and secure-access principles through the academy coursework."
       ]
     },
     {
@@ -65,7 +68,8 @@
       "startDate": "2021-10",
       "endDate": "2021-12",
       "highlights": [
-        "Completed a 10-week AI-ML virtual internship of course sessions and assessments, supported by AWS Academy."
+        "Completed a 10-week AI-ML virtual internship of instructor-led sessions and assessments, supported by AWS Academy.",
+        "Studied artificial intelligence and machine learning fundamentals, core ML workflow concepts, and introductory cloud-based ML topics through the AWS Academy curriculum."
       ]
     }
   ],
@@ -242,35 +246,38 @@
         "HTML5",
         "CSS3",
         "AWS"
-      ],
-      "url": "https://resume.assistedcareer.com/",
-      "urls": [
-        "https://www.assistedcareer.com/",
-        "https://resume.assistedcareer.com/"
       ]
     },
     {
       "name": "Image Segmentation using Python",
-      "description": "Academic project, B.Tech",
+      "description": "Academic Project, B.Tech",
       "type": "academic",
       "entity": "Vignana Bharathi Institute of Technology",
       "highlights": [
-        "Implemented image segmentation algorithms in Python and NumPy to identify and isolate individual objects within images.",
-        "Generated segmented output images in which each object was clearly separated from the background for accurate analysis."
+        "Developed image segmentation algorithms using Python and NumPy to identify, classify and isolate individual objects within digital images.",
+        "Implemented pixel-level image processing techniques to analyse image data and distinguish foreground objects from background regions.",
+        "Applied segmentation logic to separate meaningful image regions and generate segmented output images for further analysis.",
+        "Used NumPy arrays for efficient image data manipulation and pixel-level operations.",
+        "Generated segmented images with clearly isolated objects, improving visual separation and supporting accurate image analysis."
       ],
       "keywords": [
         "Python",
-        "NumPy"
+        "NumPy",
+        "Image Processing",
+        "Computer Vision"
       ]
     },
     {
       "name": "Real Estate Management using Blockchain",
-      "description": "Academic project, B.Tech",
+      "description": "Academic Project, B.Tech",
       "type": "academic",
       "entity": "Vignana Bharathi Institute of Technology",
       "highlights": [
-        "Developed a decentralized platform for secure and transparent real estate transactions using smart contracts and distributed ledger technology.",
-        "Kept transaction records tamper-proof on the blockchain, building trust between buyers and sellers."
+        "Developed a decentralized real estate management platform using blockchain to support secure and transparent property transactions.",
+        "Implemented smart contracts to define transaction rules and automate predefined property transaction workflows between buyers and sellers.",
+        "Used distributed ledger technology to maintain tamper-resistant property transaction records with transparency, traceability and data integrity.",
+        "Designed blockchain-based transaction management workflows that establish a verifiable history of property-related transactions.",
+        "Applied blockchain's decentralized architecture and cryptographic mechanisms to reduce unauthorized modification of transaction records and improve trust between stakeholders."
       ],
       "keywords": [
         "Blockchain",
@@ -281,6 +288,6 @@
   ],
   "meta": {
     "version": "v1.0.0",
-    "lastModified": "2026-12-19T20:19:00+05:30"
+    "lastModified": "2026-12-19T20:40:00+05:30"
   }
 }

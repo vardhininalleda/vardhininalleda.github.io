@@ -24,16 +24,15 @@ export const site = {
     linkedinShort: "LinkedIn",
     skip: "Skip to content",
   },
-  figure: {
-    caption: "How the Supervisor Agent routes a query",
-    query: "User query",
-    supervisor: "Supervisor agent",
-    newRequest: "New request: picks the most suitable agent",
-    followUp: "Follow-up: reuses the agent already assigned",
-    agents: "Task-specific agents (4–5)",
-    agentsForScreenReaders: "The supervisor sends the query to one of 4 to 5 task-specific agents.",
-    note: "Session state is kept in Redis, and routing history is logged.",
-    link: "Read about the project",
+  carousel: {
+    caption: "Projects",
+    previous: "Previous project",
+    next: "Next project",
+    readMore: "Read about this project",
+    slideOf: "of",
+    internship: "Internship project",
+    academic: "Academic project",
+    builtWith: "Built with",
   },
 } as const;
 

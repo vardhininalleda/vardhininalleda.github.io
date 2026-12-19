@@ -1,6 +1,6 @@
 import { site } from "@/content/site";
 import { currentJob, formatMonth, linkedin, resume, resumePdf } from "@/lib/resume";
-import { RoutingFigure } from "./routing-figure";
+import { ProjectCarousel } from "./project-carousel";
 
 export function Hero() {
   const { name, label, location } = resume.basics;
@@ -25,19 +25,14 @@ export function Hero() {
           )}
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={resumePdf.href} download className="button button-primary">
-              <span>
-                {site.actions.downloadResume}{" "}
-                <span className="font-normal">
-                  (PDF<span className="hidden sm:inline">, {resumePdf.pages} pages</span>)
-                </span>
-              </span>
+              {site.actions.downloadResume}
             </a>
             <a href={linkedin.url} rel="me" className="button button-secondary">
               {site.actions.linkedin}
             </a>
           </div>
         </div>
-        <RoutingFigure />
+        <ProjectCarousel projects={resume.projects} />
       </div>
     </section>
   );
