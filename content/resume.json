@@ -3,7 +3,7 @@
   "basics": {
     "name": "Shiva Naga Vardhini Nalleda",
     "label": "Generative AI Engineer",
-    "summary": "Generative AI Engineer (Associate Software Engineer, Enfec Solutions) with 2 years building Large Language Model (LLM) applications, Django REST APIs and React.js workflows. Developed Nethive IQ, an enterprise ChatGPT-style assistant for a US telecom client on Azure-hosted OpenAI models, and a supervisor-agent system that routes queries across 4–5 task-specific agents. Earlier built AssistedCareer, a Django and React career development and resume-builder platform with Django REST Framework APIs, template-driven resume rendering, live preview and PDF export.",
+    "summary": "Generative AI Engineer (Associate Software Engineer, Enfec Solutions) with 2 years building Large Language Model (LLM) applications and Django REST APIs in Python, including prompt engineering for Azure OpenAI. Developed Nethive IQ, an enterprise ChatGPT-style assistant for a US telecom client on Azure-hosted OpenAI models, and a supervisor-agent system that routes queries across 4–5 task-specific agents. Earlier, as a Full Stack Developer Intern, built AssistedCareer, a Django and React.js career development and resume-builder platform with Django REST Framework APIs, template-driven resume rendering, live preview and PDF export.",
     "location": {
       "city": "Hyderabad",
       "region": "Telangana",
@@ -25,7 +25,7 @@
       "summary": "Two projects: Nethive IQ, an enterprise AI chatbot for a US telecom client, and Supervisor Agent, a multi-agent orchestration system."
     },
     {
-      "name": "AssistedCareer, Perabot Furnishings",
+      "name": "Perabot Furnishings",
       "position": "Full Stack Developer Intern",
       "location": "Remote",
       "startDate": "2023-01",
@@ -37,8 +37,7 @@
       "startDate": "2022-07",
       "endDate": "2022-09",
       "highlights": [
-        "Completed a 10-week Robotic Process Automation (RPA) virtual internship of instructor-led sessions and assessments, supported by Blue Prism University.",
-        "Studied RPA concepts, business process automation fundamentals, and how software robots support repeatable workflow automation through the Blue Prism–supported curriculum."
+        "Studied Robotic Process Automation (RPA) concepts, business process automation fundamentals, and how software robots support repeatable workflow automation over 10 weeks of instructor-led sessions and assessments."
       ]
     },
     {
@@ -47,9 +46,8 @@
       "startDate": "2022-04",
       "endDate": "2022-06",
       "highlights": [
-        "Completed an 8-week Salesforce Developer virtual internship on Trailhead through SmartInternz and AICTE, with instructor-led sessions and assessments.",
         "Learned Salesforce Fundamentals, Organizational Setup, Relationship & Process Automation, Types of Flows & Security, Apex, Testing & Debugging, VS Code Setup & CLI Setup, and Lightning Web Components (LWC) & API.",
-        "Earned the Apex Specialist and Process Automation Specialist superbadges on Trailhead."
+        "Completed 8 weeks of instructor-led sessions and assessments on Trailhead."
       ]
     },
     {
@@ -58,8 +56,7 @@
       "startDate": "2022-03",
       "endDate": "2022-05",
       "highlights": [
-        "Completed a 10-week cybersecurity virtual internship of instructor-led sessions and assessments, supported by Palo Alto Networks Cybersecurity Academy.",
-        "Studied cybersecurity fundamentals, common threat types, network security concepts, and secure-access principles through the academy coursework."
+        "Studied cybersecurity fundamentals, common threat types, network security concepts, and secure-access principles over 10 weeks of instructor-led sessions and assessments supported by Palo Alto Networks Cybersecurity Academy."
       ]
     },
     {
@@ -68,8 +65,7 @@
       "startDate": "2021-10",
       "endDate": "2021-12",
       "highlights": [
-        "Completed a 10-week AI-ML virtual internship of instructor-led sessions and assessments, supported by AWS Academy.",
-        "Studied artificial intelligence and machine learning fundamentals, core ML workflow concepts, and introductory cloud-based ML topics through the AWS Academy curriculum."
+        "Studied artificial intelligence and machine learning fundamentals, core ML workflow concepts, and introductory cloud-based ML topics over 10 weeks of instructor-led sessions and assessments supported by AWS Academy."
       ]
     }
   ],
@@ -115,7 +111,7 @@
       "name": "Generative AI",
       "keywords": [
         "Large Language Models (LLMs)",
-        "Retrieval-Augmented Generation (RAG)",
+        "RAG",
         "Agentic AI",
         "Multi-Agent Orchestration",
         "Prompt Engineering"
@@ -131,11 +127,11 @@
       ]
     },
     {
-      "name": "Machine Learning",
+      "name": "Machine Learning (ML)",
       "keywords": [
-        "Machine Learning (ML)",
-        "Deep Learning (DL)",
+        "Deep Learning",
         "Natural Language Processing (NLP)",
+        "Computer Vision",
         "Clustering"
       ]
     },
@@ -224,7 +220,7 @@
       "name": "AssistedCareer",
       "description": "Internship Project: Career Development & Resume Builder Platform",
       "type": "application",
-      "entity": "AssistedCareer, Perabot Furnishings",
+      "entity": "Perabot Furnishings",
       "roles": [
         "Full Stack Developer Intern"
       ],
@@ -255,10 +251,8 @@
       "entity": "Vignana Bharathi Institute of Technology",
       "highlights": [
         "Developed image segmentation algorithms using Python and NumPy to identify, classify and isolate individual objects within digital images.",
-        "Implemented pixel-level image processing techniques to analyse image data and distinguish foreground objects from background regions.",
-        "Applied segmentation logic to separate meaningful image regions and generate segmented output images for further analysis.",
-        "Used NumPy arrays for efficient image data manipulation and pixel-level operations.",
-        "Generated segmented images with clearly isolated objects, improving visual separation and supporting accurate image analysis."
+        "Implemented pixel-level image processing with NumPy arrays to analyse image data and distinguish foreground objects from background regions.",
+        "Applied segmentation logic to separate meaningful image regions and generate segmented output images with clearly isolated objects for further image analysis."
       ],
       "keywords": [
         "Python",
@@ -275,8 +269,7 @@
       "highlights": [
         "Developed a decentralized real estate management platform using blockchain to support secure and transparent property transactions.",
         "Implemented smart contracts to define transaction rules and automate predefined property transaction workflows between buyers and sellers.",
-        "Used distributed ledger technology to maintain tamper-resistant property transaction records with transparency, traceability and data integrity.",
-        "Designed blockchain-based transaction management workflows that establish a verifiable history of property-related transactions.",
+        "Designed blockchain-based transaction management workflows on distributed ledger technology that keep a tamper-resistant, verifiable history of property transactions with transparency, traceability and data integrity.",
         "Applied blockchain's decentralized architecture and cryptographic mechanisms to reduce unauthorized modification of transaction records and improve trust between stakeholders."
       ],
       "keywords": [
@@ -288,6 +281,6 @@
   ],
   "meta": {
     "version": "v1.0.0",
-    "lastModified": "2026-12-19T20:40:00+05:30"
+    "lastModified": "2026-12-19T23:30:00+05:30"
   }
 }
