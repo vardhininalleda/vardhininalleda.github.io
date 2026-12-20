@@ -15,8 +15,9 @@ export function SiteFooter() {
             </a>
           </li>
           <li>
-            <a href={resumePdf.href} download className="link inline-flex min-h-11 items-center">
-              {site.actions.downloadResume}
+            <a href={resumePdf.href} target="_blank" rel="noopener" className="link inline-flex min-h-11 items-center">
+              {site.actions.viewResume}
+              <span className="sr-only"> {site.actions.opensInNewTab}</span>
             </a>
           </li>
           {lastUpdated && <li className="text-muted">Updated {lastUpdated}</li>}

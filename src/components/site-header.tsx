@@ -38,8 +38,14 @@ export function SiteHeader() {
           >
             {site.actions.linkedinShort}
           </a>
-          <a href={resumePdf.href} download className="button button-secondary min-h-11 px-3 sm:px-4">
+          <a
+            href={resumePdf.href}
+            target="_blank"
+            rel="noopener"
+            className="button button-secondary min-h-11 px-3 sm:px-4"
+          >
             {site.actions.resumeShort}
+            <span className="sr-only"> {site.actions.opensInNewTab}</span>
           </a>
         </div>
       </div>

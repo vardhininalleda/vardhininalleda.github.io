@@ -18,8 +18,9 @@ export const site = {
   ],
   navSections: ["work", "projects", "skills"],
   actions: {
-    downloadResume: "Download resume",
+    viewResume: "View resume",
     resumeShort: "Resume (PDF)",
+    opensInNewTab: "(opens in a new tab)",
     linkedin: "LinkedIn profile",
     linkedinShort: "LinkedIn",
     skip: "Skip to content",

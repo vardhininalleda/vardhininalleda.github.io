@@ -27,8 +27,9 @@ export function Hero() {
             </p>
           )}
           <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
-            <a href={resumePdf.href} download className="button button-primary w-full sm:w-auto">
-              {site.actions.downloadResume}
+            <a href={resumePdf.href} target="_blank" rel="noopener" className="button button-primary w-full sm:w-auto">
+              {site.actions.viewResume}
+              <span className="sr-only"> {site.actions.opensInNewTab}</span>
             </a>
             <a href={linkedin.url} rel="me" className="button button-secondary w-full sm:w-auto">
               {site.actions.linkedin}
