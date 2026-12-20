@@ -245,6 +245,54 @@
       ]
     },
     {
+      "name": "Hospital FAQ Chatbot",
+      "description": "MediCare Assistant, an AI receptionist for a fictional multi-speciality hospital",
+      "type": "demo",
+      "highlights": [
+        "Built MediCare Assistant, a full-screen multilingual chat (English, Telugu and Hindi) that answers questions about a fictional hospital's doctors, departments, timings, insurance and diagnostics with streaming replies.",
+        "Grounded answers in a typed 107-document knowledge base (26 doctors, 13 departments, 47 FAQs) retrieved with BM25, refused when the documents did not support an answer, and sent emergency and self-harm messages to a fixed safety reply.",
+        "Added code-selected doctor and department cards and a Gemini-to-Groq-to-Ollama-to-FAQ answer fallback, covered by 113 Vitest unit and API tests."
+      ],
+      "keywords": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Google Gemini",
+        "BM25 retrieval",
+        "Zod",
+        "Tailwind CSS",
+        "Vitest"
+      ],
+      "urls": [
+        "https://hospital-faq-chatbot.vercel.app",
+        "https://github.com/vardhininalleda/hospital-faq-chatbot"
+      ]
+    },
+    {
+      "name": "Real Estate AI Assistant",
+      "description": "Vanabhoomi Estates, a fictional gated plotted community near Hyderabad",
+      "type": "demo",
+      "highlights": [
+        "Built a marketing site for Vanabhoomi Estates, a fictional 180-plot gated community, covering plot pricing, amenities, location, approvals and site visits, all labelled as demo data.",
+        "Added a floating AI chatbot that answers from an in-repo knowledge base, cites the sections it used, refuses to invent prices, approvals or RERA numbers, and hands off to sales when it has no answer.",
+        "Ran it on Gemini or Groq behind one provider interface with keyword and optional Gemini embedding retrieval, and guarded the chat endpoint with Zod validation and per-IP rate limiting, covered by 17 Vitest tests."
+      ],
+      "keywords": [
+        "Next.js 16",
+        "React 19",
+        "TypeScript",
+        "Google Gemini",
+        "Groq",
+        "Zod",
+        "Tailwind CSS",
+        "Vitest"
+      ],
+      "urls": [
+        "https://real-estate-ai-assistant-jade.vercel.app",
+        "https://github.com/vardhininalleda/real-estate-ai-assistant"
+      ]
+    },
+    {
       "name": "Image Segmentation using Python",
       "description": "Academic Project, B.Tech",
       "type": "academic",
@@ -281,6 +329,6 @@
   ],
   "meta": {
     "version": "v1.0.0",
-    "lastModified": "2026-12-19T23:30:00+05:30"
+    "lastModified": "2026-12-20T11:49:00+05:30"
   }
 }
