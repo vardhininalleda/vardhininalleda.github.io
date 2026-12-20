@@ -37,7 +37,7 @@
       "startDate": "2022-07",
       "endDate": "2022-09",
       "highlights": [
-        "Studied Robotic Process Automation (RPA) concepts, business process automation fundamentals, and how software robots support repeatable workflow automation over 10 weeks of instructor-led sessions and assessments."
+        "Studied Robotic Process Automation (RPA) concepts and business process automation fundamentals over 10 weeks of instructor-led sessions and assessments."
       ]
     },
     {
@@ -249,8 +249,8 @@
       "description": "MediCare Assistant, an AI receptionist for a fictional multi-speciality hospital",
       "type": "demo",
       "highlights": [
-        "Built MediCare Assistant, a full-screen multilingual chat (English, Telugu and Hindi) that answers questions about a fictional hospital's doctors, departments, timings, insurance and diagnostics with streaming replies.",
-        "Grounded answers in a typed 107-document knowledge base (26 doctors, 13 departments, 47 FAQs) retrieved with BM25, refused when the documents did not support an answer, and sent emergency and self-harm messages to a fixed safety reply.",
+        "Built MediCare Assistant, a full-screen multilingual chat (English, Telugu, Hindi) answering questions about a fictional hospital's doctors, departments, timings, insurance and diagnostics, with streaming replies.",
+        "Grounded answers in a typed 107-document knowledge base (26 doctors, 13 departments, 47 FAQs) with BM25 retrieval, refused unsupported questions, and routed emergencies to a fixed safety reply.",
         "Added code-selected doctor and department cards and a Gemini-to-Groq-to-Ollama-to-FAQ answer fallback, covered by 113 Vitest unit and API tests."
       ],
       "keywords": [
@@ -273,9 +273,9 @@
       "description": "Vanabhoomi Estates, a fictional gated plotted community near Hyderabad",
       "type": "demo",
       "highlights": [
-        "Built a marketing site for Vanabhoomi Estates, a fictional 180-plot gated community, covering plot pricing, amenities, location, approvals and site visits, all labelled as demo data.",
-        "Added a floating AI chatbot that answers from an in-repo knowledge base, cites the sections it used, refuses to invent prices, approvals or RERA numbers, and hands off to sales when it has no answer.",
-        "Ran it on Gemini or Groq behind one provider interface with keyword and optional Gemini embedding retrieval, and guarded the chat endpoint with Zod validation and per-IP rate limiting, covered by 17 Vitest tests."
+        "Built a marketing site for Vanabhoomi Estates, a fictional 180-plot gated community: plot pricing, amenities, location, approvals and site visits, all labelled demo data.",
+        "Added a floating AI chatbot that answers from an in-repo knowledge base, cites its sources, refuses to invent prices, approvals or RERA numbers, and hands off to sales when unsure.",
+        "Ran it on Gemini or Groq behind one provider interface with keyword or Gemini embedding retrieval, and guarded the chat endpoint with Zod validation, per-IP rate limiting and 17 Vitest tests."
       ],
       "keywords": [
         "Next.js 16",
@@ -298,9 +298,9 @@
       "type": "academic",
       "entity": "Vignana Bharathi Institute of Technology",
       "highlights": [
-        "Developed image segmentation algorithms using Python and NumPy to identify, classify and isolate individual objects within digital images.",
-        "Implemented pixel-level image processing with NumPy arrays to analyse image data and distinguish foreground objects from background regions.",
-        "Applied segmentation logic to separate meaningful image regions and generate segmented output images with clearly isolated objects for further image analysis."
+        "Developed image segmentation algorithms in Python and NumPy to identify, classify and isolate individual objects in digital images.",
+        "Implemented pixel-level processing with NumPy arrays to distinguish foreground objects from background regions.",
+        "Applied segmentation logic to separate image regions and output segmented images with clearly isolated objects for analysis."
       ],
       "keywords": [
         "Python",
@@ -315,10 +315,10 @@
       "type": "academic",
       "entity": "Vignana Bharathi Institute of Technology",
       "highlights": [
-        "Developed a decentralized real estate management platform using blockchain to support secure and transparent property transactions.",
-        "Implemented smart contracts to define transaction rules and automate predefined property transaction workflows between buyers and sellers.",
-        "Designed blockchain-based transaction management workflows on distributed ledger technology that keep a tamper-resistant, verifiable history of property transactions with transparency, traceability and data integrity.",
-        "Applied blockchain's decentralized architecture and cryptographic mechanisms to reduce unauthorized modification of transaction records and improve trust between stakeholders."
+        "Developed a decentralized real estate platform on blockchain for secure, transparent property transactions.",
+        "Implemented smart contracts that define transaction rules and automate property workflows between buyers and sellers.",
+        "Designed distributed-ledger workflows that keep a tamper-resistant, verifiable transaction history with traceability and data integrity.",
+        "Applied blockchain's decentralized architecture and cryptography to reduce unauthorized record changes and build stakeholder trust."
       ],
       "keywords": [
         "Blockchain",
